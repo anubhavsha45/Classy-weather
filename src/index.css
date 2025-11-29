@@ -1,13 +1,126 @@
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(150deg, #e8f0ff, #f5f8ff 40%, #ffffff 90%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  color: #1f1f1f;
+}
+.app {
+  margin-top: 60px;
+  background: rgba(255, 255, 255, 0.55);
+  padding: 45px 55px 55px;
+  border-radius: 22px;
+  backdrop-filter: blur(14px);
+  width: 85%;
+  max-width: 720px;
+
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.06);
+  animation: fadeIn 0.7s ease-out;
+  text-align: center;
+}
+h1 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  letter-spacing: 1.5px;
+  color: #262626;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+h2 {
+  font-size: 1.25rem;
+  margin-top: 25px;
+  color: #4b4b4b;
+  font-weight: 500;
+}
+input {
+  padding: 14px 20px;
+  width: 70%;
+  font-size: 1.1rem;
+  font-weight: 500;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.9);
+  outline: none;
+  margin-top: 18px;
+  text-transform: uppercase;
+
+  transition: 0.25s ease-in-out;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.06);
+}
+
+input:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 5px 18px rgba(108, 99, 255, 0.28);
+}
+.weather {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  margin-top: 35px;
+  padding: 0;
+  list-style: none;
+  flex-wrap: wrap;
+}
+.day {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 18px;
+  width: 150px;
+  padding: 20px 16px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+  animation: slideUp 0.45s ease;
+}
+
+.day:hover {
+  transform: translateY(-8px);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.12);
+}
+
+.day img {
+  width: 70px;
+  height: 70px;
+}
+
+.day span {
+  display: block;
+  margin-top: 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2f2f2f;
+}
+
+.day p {
+  margin-top: 6px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
